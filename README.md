@@ -14,3 +14,11 @@ Lightkeeper uses hotkeys extensively and gets out of the way in case you need to
 Just press Ctrl-T to open a terminal in a new tab.
 
 **LightkeeperRM is customizable**, modular and easily extendable, so that it can be modified for different needs.
+
+# MCP
+`lightkeeper-mcp` lets AI assistants monitor or manage hosts through `lightkeeper-core` over a restricted `mcp.sock`.  
+Host access can be limited to read-only operations or to specific modules per-host. See the MCP settings tab in Lightkeeper's preferences dialog.
+
+MCP currently requires a running standalone `lightkeeper-core`, either on the same machine as the MCP client
+or on another host. The backend embedded in the desktop app does not expose `mcp.sock` yet.
+See https://github.com/kalaksi/lightkeeper/blob/master/doc/lightkeeper-mcp.md for setup.
