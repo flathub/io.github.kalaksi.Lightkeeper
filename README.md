@@ -21,4 +21,4 @@ Host access can be limited to read-only operations or to specific modules per-ho
 
 MCP currently requires a running standalone `lightkeeper-core`, either on the same machine as the MCP client
 or on another host. The backend embedded in the desktop app does not expose `mcp.sock` yet.
-See [doc/lightkeeper-mcp.md](doc/lightkeeper-mcp.md) for setup.
+See https://github.com/kalaksi/lightkeeper/blob/master/doc/lightkeeper-mcp.md for setup.
