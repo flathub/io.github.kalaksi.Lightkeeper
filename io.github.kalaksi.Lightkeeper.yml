@@ -76,10 +76,10 @@ modules:
   - name: ksshaskpass
     buildsystem: cmake-ninja
     sources:
-      - type: git
-        url: https://invent.kde.org/plasma/ksshaskpass.git
-        # Plasma/6.6
-        commit: 67c43fee0d003e085b34fdeada468a0a5c8cf92e
+      - type: archive
+        url: https://download.kde.org/Attic/plasma/6.6.2/ksshaskpass-6.6.2.tar.xz
+        # 6.6.2
+        sha256: 0ef4d19643fabb5ef1e23c4686d6a96d33b5ed8f25d1654d4c8254bcfbff2261
   - name: rsync
     buildsystem: autotools
     config-opts:
@@ -93,8 +93,8 @@ modules:
     buildsystem: simple
     sources:
       - type: archive
-        url: https://github.com/kalaksi/lightkeeper/archive/refs/tags/v0.56.0.tar.gz
-        sha256: 1b59db5c65c2876087da5ce4b454de26dc13890c739d206ca841644a0af382ff
+        url: https://github.com/kalaksi/lightkeeper/archive/refs/tags/v0.57.3.tar.gz
+        sha256: 71f9f6e8aee4147720530c0b1262c725710b9585c492c8f34c7a842d0093a7f0
       - "cargo-sources.json"
     build-options:
       append-path: /usr/lib/sdk/rust-stable/bin
